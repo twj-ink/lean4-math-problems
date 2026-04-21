@@ -1,0 +1,23 @@
+name = "new1"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["New1"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "6455ba8ab6d25ef9f661dc663a524375d3984164"
+
+[[require]]
+name = "LeanCopilot"
+git = "https://github.com/lean-dojo/LeanCopilot.git"
+rev = "main"
+
+[[lean_lib]]
+name = "New1"
+
+moreLinkArgs = ["-L./.lake/packages/LeanCopilot/.lake/build/lib", "-lctranslate2"]
